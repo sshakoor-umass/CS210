@@ -1,0 +1,20 @@
+{
+  "files.readonlyInclude": {
+    "src/main/java/integers/FindIntegersProblem.java": true,
+    "src/main/java/integers/FindIntegersDriver.java": true,
+    "src/main/java/search/SearchProblem.java": true,
+    "src/main/java/mazes/Maze.java": true,
+    "src/main/java/mazes/MazeGenerator.java": true,
+    "src/main/java/mazes/MazeDriver.java": true,
+    "src/main/java/mazes/Cell.java": true,
+    "src/main/java/graphs/GraphException.java": true,
+    "src/main/java/graphs/GraphInterface.java": true,
+    "src/main/java/graphs/UnweightedSparseGraph.java": true,
+    "src/main/java/graphs/GraphMarker.java": true,
+    "src/main/java/graphs/UnweightedGraphInterface.java": true,
+    "src/main/java/graphs/BaseGraphMarker.java": true,
+    "src/main/java/graphs/BaseGraph.java": true,
+    "src/main/java/graphs/IntegerNodeIterator.java": true,
+    "src/main/java/graphs/IntegerNode.java": true
+  }
+}
